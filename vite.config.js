@@ -15,8 +15,7 @@ export default
         kontak: 'kontak.html',
         komunitas: 'komunitas.html',
         diklat: 'diklat.html',
-        sim: 'sim.html',
       },
     },
-  },
+  }
 })

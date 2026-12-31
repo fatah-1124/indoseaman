@@ -36,7 +36,7 @@ function App() {
               <a className="hero-button hero-button-primary" href="layanan.html">
                 {isEnglish ? 'Explore now' : 'Layanan Kami'}
               </a>
-              <a className="hero-button hero-button-secondary" href="http://localhost:8000/karir">
+              <a className="hero-button hero-button-secondary" href="http://indoseaman.test/karir">
                 {isEnglish ? 'Job Vacancy' : 'Peluang Kerja'} 
               </a>
               <a className="hero-button hero-button-secondary" href="profil.html">
