@@ -33,10 +33,10 @@ function App() {
                 : 'IndoSeaman membantu insan maritim menemukan peluang, membangun koneksi, dan tumbuh bersama industri pelayaran Indonesia. Dari Pelaut, untuk kejayaan Maritim Indonesia.'}
             </p>
             <div className="hero-actions">
-              <a className="hero-button hero-button-primary" href="http://indoseaman.test">
+              <a className="hero-button hero-button-primary" href="https://app.indoseaman.my.id">
                 {isEnglish ? 'Explore now' : 'Layanan Kami'}
               </a>
-              <a className="hero-button hero-button-secondary" href="http://indoseaman.test/karir">
+              <a className="hero-button hero-button-secondary" href="https://app.indoseaman.my.id/karir">
                 {isEnglish ? 'Job Vacancy' : 'Peluang Kerja'} 
               </a>
               <a className="hero-button hero-button-secondary" href="profil.html">
